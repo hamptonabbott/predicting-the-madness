@@ -3,7 +3,7 @@
 **Course:** DTSC 2302 — Project 2
 **Author:** Hampton Abbott
 **Date:** April 2026
-**Repository:** [github.com/HPAuncc/March-Madness-Model](https://github.com/HPAuncc/March-Madness-Model)
+**Repository:** [github.com/hamptonabbott/March-Madness-Model](https://github.com/hamptonabbott/March-Madness-Model)
 
 ---
 
@@ -290,7 +290,7 @@ The full analysis is contained in a single Jupyter notebook (`notebooks/march_ma
 To reproduce:
 ```bash
 # 1. Clone the repo
-git clone https://github.com/HPAuncc/March-Madness-Model.git
+git clone https://github.com/hamptonabbott/March-Madness-Model.git
 
 # 2. Install dependencies
 pip install -r requirements.txt
