@@ -85,17 +85,17 @@ For March Madness specifically: the model confirms that seed is meaningful but n
 
 ## How Did the Model Actually Do in 2026?
 
-Across the full 2026 tournament — 59 main bracket games the model had never seen — the Random Forest correctly predicted **46 of 59 matchups (78.0%)**.
+Across the full 2026 tournament — 63 main bracket games the model had never seen — the Random Forest correctly predicted **50 of 63 matchups (79.4%)**.
 
 | Round | Correct | Total | Accuracy |
 |---|---|---|---|
-| Round of 64 | 23 | 28 | 82% |
+| Round of 64 | 27 | 32 | 84% |
 | Round of 32 | 12 | 16 | 75% |
 | Sweet 16 | 5 | 8 | 62% |
 | Elite Eight | 3 | 4 | 75% |
 | Final Four | 2 | 2 | 100% |
 | Championship | 1 | 1 | 100% |
-| **Total** | **46** | **59** | **78.0%** |
+| **Total** | **50** | **63** | **79.4%** |
 
 The model was sharpest in the first round, where seed gaps are largest and favorites almost always win. It got shakier in the Sweet 16 — exactly where the bracket gets genuinely unpredictable — then finished strong, correctly predicting both Final Four games and the championship. **Michigan** defeated UConn 69–63 to win the 2026 national title, and the model had Michigan winning it all.
 

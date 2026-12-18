@@ -2,7 +2,7 @@
 
 A machine-learning approach to the NCAA men's basketball tournament: engineer relative team-strength features from regular-season data, compare four classifiers, and evaluate on a real, unseen bracket.
 
-**Result: 46 of 59 games correct (78%) on the 2026 tournament — including both Final Four games and the champion.**
+**Result: 50 of 63 games correct (79%) on the 2026 tournament — including both Final Four games and the champion.**
 
 📖 [Case study](https://hamptonabbott.com/projects/predicting-the-madness) · [Technical report](https://hamptonabbott.com/projects/predicting-the-madness-report)
 
@@ -16,7 +16,7 @@ A machine-learning approach to the NCAA men's basketball tournament: engineer re
 
 | Round | Record |
 |---|---|
-| Full tournament (2026) | 46 / 59 (78%) |
+| Full tournament (2026) | 50 / 63 (79%) |
 | Final Four | 2 / 2 |
 | Championship | Correctly picked the champion |
 
