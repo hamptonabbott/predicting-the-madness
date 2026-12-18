@@ -3,7 +3,7 @@
 **Course:** DTSC 2302 — Project 2
 **Author:** Hampton Abbott
 **Date:** April 2026
-**Repository:** [github.com/hamptonabbott/March-Madness-Model](https://github.com/hamptonabbott/March-Madness-Model)
+**Repository:** [github.com/hamptonabbott/predicting-the-madness](https://github.com/hamptonabbott/predicting-the-madness)
 
 ---
 
@@ -46,7 +46,7 @@ EDA was conducted in Section 2 of the notebook to inform feature engineering dec
 
 ### Key Findings
 
-**Seed win rates:** 1-seeds win ~85% of first-round games. Win rates decline steadily through seed 8, then stabilize — seeds 9–16 all win between 15–35% of their games. This confirmed seed as a meaningful but non-deterministic feature.
+**Seed win rates:** Across all tournament rounds (2003–2025), 1-seeds win about 80% of their games. Win rates fall to roughly 50% by the 5–7 seeds and keep declining unevenly after that: 11-seeds (about 45%) outperform the 8–10 seeds, while 14- and 15-seeds win only about 11–12%. This confirmed seed as a meaningful but non-deterministic feature.
 
 **Upset frequency:** The seed matchup heatmap (notebook Section 2) shows that 5 vs. 12 and 6 vs. 11 matchups produce disproportionately frequent upsets relative to seed gap. This is consistent with the well-known "12-over-5" phenomenon in bracket folklore.
 
@@ -290,7 +290,7 @@ The full analysis is contained in a single Jupyter notebook (`notebooks/march_ma
 To reproduce:
 ```bash
 # 1. Clone the repo
-git clone https://github.com/hamptonabbott/March-Madness-Model.git
+git clone https://github.com/hamptonabbott/predicting-the-madness.git
 
 # 2. Install dependencies
 pip install -r requirements.txt
